@@ -270,7 +270,6 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 *  [Keycloak Redis Cache](https://github.com/p2-inc/keycloak-redis-cache)
 *  [Cloudflare Turnstile support for Keycloak](https://github.com/systemofapwne/keycloak-turnstile)
 *  [Personal Access Tokens (PAT) for Keycloak by Cloud-IAM](https://github.com/cloud-iam/Keycloak-Personal-Access-Token)
-*  [Sign in with Bluesky / AT Protocol for Keycloak by Cloud-IAM](https://github.com/cloud-iam/Keycloak-AT-Protocol)
 
 ## Integrations
 *  [Keycloak HTTP/MQTT/CoAP IoT Brokers Adapter](https://github.com/authbroker/authbroker)
